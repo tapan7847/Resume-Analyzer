@@ -101,19 +101,6 @@ Then open:
 
 ---
 
-##  Screenshots
-
-###  Home Page
-Upload your resume and paste the job description.  
-```
-![Home Page](./screenshots/home.png)
-```
-
-###  Result Page
-View AI-generated match results and suggestions.  
-```
-![Result Page](./screenshots/result.png)
-```
 
 ---
 
@@ -160,11 +147,11 @@ You can deploy the project as follows:
 
 ---
 
-## 🧑 Author
+##  Author
 
 ** Tapan Barik**  
  MERN Stack Developer | Passionate about AI & Web Applications  
- [your-email@example.com]  
+ [tapanbarik080@gmail.com]  
  [https://github.com/TapanBarik](https://github.com/TapanBarik)
 
 ---
